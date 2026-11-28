@@ -36,7 +36,15 @@
     "backticked",
     "dedup",
     "metacharacter",
-    "unparseable"
+    "unparseable",
+    "behaviour",
+    "gsub",
+    "ltrimstr",
+    "normalised",
+    "reposted",
+    "reposting",
+    "startswith",
+    "tlane"
   ],
   "[yaml]": {
     "editor.defaultFormatter": "redhat.vscode-yaml"
