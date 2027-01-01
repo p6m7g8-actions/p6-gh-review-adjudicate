@@ -10,7 +10,7 @@ jobs:
       - name: Checkout repository
         uses: p6m7g8-actions/gh-repo-checkout@main
 
-      - name: Run local ai-adjudicator action
+      - name: Run local p6-gh-review-adjudicate action
         uses: ./
         with:
           gh_token: ${{ secrets.P6_A_GH_TOKEN }}

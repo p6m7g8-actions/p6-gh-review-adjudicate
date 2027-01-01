@@ -1,6 +1,6 @@
-# p6m7g8-actions/ai-adjudicator
+# p6m7g8-actions/p6-gh-review-adjudicate
 
-- [p6m7g8-actions/ai-adjudicator](#p6m7g8-actionsai-adjudicator)
+- [p6m7g8-actions/p6-gh-review-adjudicate](#p6m7g8-actionsp6-gh-review-adjudicate)
   - [Usage](#usage)
   - [Verdict contract](#verdict-contract)
     - [Freshness](#freshness)
@@ -38,7 +38,7 @@ jobs:
 ## Verdict contract
 
 Adjudication reads one voice: the Claude review posted by
-[`p6m7g8-actions/claude`](https://github.com/p6m7g8-actions/claude), which is the
+[`p6m7g8-actions/p6-code-review`](https://github.com/p6m7g8-actions/p6-code-review), which is the
 producer of this contract. Codex is retired, so there is no second reviewer to
 reconcile against and nothing that can disagree.
 
