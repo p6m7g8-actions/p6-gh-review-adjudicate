@@ -141,7 +141,7 @@ runs:
           exit 0
         fi
 
-        # Paginated: a p6-build fleet puts well over 100 check runs on a SHA,
+        # Paginated: a p6-repo-build fleet puts well over 100 check runs on a SHA,
         # and a truncated page makes a required check read as absent, which is
         # a permanent proceed=false with nothing in the log to explain it.
         checks_json=$(gh api --paginate -H "Accept: application/vnd.github+json" \
@@ -239,7 +239,7 @@ runs:
       run: |
         set -euo pipefail
 
-        # Verdict contract, produced by p6m7g8-actions/claude. The LAST THREE
+        # Verdict contract, produced by p6m7g8-actions/p6-code-review. The LAST THREE
         # NON-EMPTY LINES of the comment, in this order and nothing after them:
         #
         #   Review-Lane: code
@@ -503,7 +503,7 @@ runs:
           printf ' must be, in this order and with nothing after them: a lane line naming the review lane,'
           printf ' an overall line reading either that the patch is correct or that it is incorrect, and a'
           printf ' findings-total line carrying an integer. The exact spelling is defined by the producer,'
-          printf ' p6m7g8-actions/claude. Emit them as plain text: no bold, no list marker, no code fence,'
+          printf ' p6m7g8-actions/p6-code-review. Emit them as plain text: no bold, no list marker, no code fence,'
           printf ' no table, and no trailing footer.\n\n'
           printf 'Verdict is "iterate". This is reported rather than passed over in silence because a silent'
           printf ' iterate consumes the whole fix loop.\n'
